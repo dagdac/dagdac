@@ -15,7 +15,7 @@
 
 | 작업 | 내용 | 규모 | 상태 |
 |---|---|---|---|
-| **Fact Checker v0.2** (`agent-hub` PR #2) | Reporter 출력을 원문과 대조해 Ledger 반영 / 심의위원회 / 반려 / 보류로 분기하는 규약과 결정론 규칙 구현. 테스트 16개 | +2,365줄, 13개 파일 | 리뷰 대기 |
+| **Fact Checker v0.2** (`agent-hub` PR #2) | Reporter 출력을 원문과 대조해 Ledger 반영 / 심의위원회 / 반려 / 보류로 분기하는 규약과 결정론 규칙 구현. 테스트 16개 | +2,365줄, 13개 파일 | 병합 |
 | **Perception Agent** (`newsmemory-app` PR #9) | 수집기 출력에서 기업·출처·문서 유형·정정 여부를 식별하고 Reporter로 라우팅. 판단 결과를 SQLite 원장에 기록해 중복 처리 방지 | +1,892줄 | `develop` 병합 |
 
 - 사용 기술: Python, FastAPI, SQLite, pytest
