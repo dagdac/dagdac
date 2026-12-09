@@ -28,7 +28,7 @@
 | 작업 | 내용 | 규모 | 상태 |
 |---|---|---|---|
 | **Run 플로우 목업** ([PR #2](https://github.com/KW-Libra/libra-frontend/pull/2)) | FOMC 시나리오 기반 실행 화면, 단계 표시(stepper), 의사결정 이력, 결과 분기 4종과 시나리오 선택기 | +3,070줄 | 병합 |
-| **Run 화면 디자인 개편** ([PR #7](https://github.com/KW-Libra/libra-frontend/pull/7)) | 전체 대화 기록·중재·최종 판정을 담은 리포트 페이지와 화면 재디자인 | +6,678줄 | 미병합 (프로젝트 종료) |
+| **Run 화면 디자인 개편** ([PR #7](https://github.com/KW-Libra/libra-frontend/pull/7)) | 전체 대화 기록·중재·최종 판정을 담은 리포트 페이지와 화면 재디자인 | +6,678줄 | 미병합 |
 
 - 사용 기술: Vue, TypeScript, CSS
 
